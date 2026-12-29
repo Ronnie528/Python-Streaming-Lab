@@ -57,6 +57,6 @@ if __name__ == "__main__":
     - It should print rows from the CSV file every 'delay' seconds.
     """
     test_queue = Queue()
-    producer = CSVProducer("/Users/veronicacornwell/Streaming_Code/Python-Streaming-Lab/transactions.csv", test_queue, delay=1.0)
+    producer = CSVProducer("transactions.csv", test_queue, delay=1.0)
     producer.start()
    

@@ -28,7 +28,7 @@ def main():
     shared_queue = Queue()
 
     # Instantiate the producer and consumer
-    producer = CSVProducer("/Users/veronicacornwell/Streaming_Code/Python-Streaming-Lab/transactions.csv", shared_queue, delay=1.0)
+    producer = CSVProducer("transactions.csv", shared_queue, delay=1.0)
     consumer = Consumer(shared_queue)
 
     # Create threads for producer and consumer
